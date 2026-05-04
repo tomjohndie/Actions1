@@ -64,3 +64,6 @@ secrets 里要设置两个密钥 TELEGRAM_CHAT_ID 和 TELEGRAM_TOKEN
   
 ### ➡ 3 设置完上面两个操作后，回到这边网页，点击 * Commit changes * 保存并上传
 
+<img width="829" height="625" alt="image" src="https://github.com/user-attachments/assets/456c49e9-deb3-4705-8b9b-a7740c6e8706" />
+
+upstream_sync_repo: maillab/cloud-mail   如果你要其他项目也运行这个自动更新工作流，把【maillab/cloud-mail】修改成你需要自动更新的工作流就可以了。
