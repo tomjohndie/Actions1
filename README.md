@@ -1,5 +1,6 @@
 # Actions1
-Actions  白牌我的世界类型的游戏机 java 类游戏，Auto build NanoLimbo jar
+Actions 设置自动化工作流，自动更新for项目。
+
 <img width="1766" height="266" alt="image" src="https://github.com/user-attachments/assets/0dc19f3e-1939-47e0-ad6c-b78067744bbd" />
 
 ### ➡ 点击 *Actions* 
@@ -20,7 +21,7 @@ Actions  白牌我的世界类型的游戏机 java 类游戏，Auto build NanoLi
 
 <img width="962" height="692" alt="image" src="https://github.com/user-attachments/assets/de34156e-240e-4c69-bd58-89fe38bee135" />
 
-  ####  **Settings** 设置
+  #### 右键新建网页打开 **Settings** 设置
  ➡ -2. 找到左侧 **Agents** -  **General**
   
  ➡ -3. 点击 **General**
@@ -54,10 +55,12 @@ secrets 里要设置两个密钥 TELEGRAM_CHAT_ID 和 TELEGRAM_TOKEN
 
 记得选 *secrets* 是密钥 【加密，不会显示】，*variables* 是变量【明文，会暴露】
 
-  #### 设置 * Settings *
+ ---
+  
+  #### 设置 * Settings * 完毕回到之前那个网页
 
 
-<img width="1461" height="356" alt="image" src="https://github.com/user-attachments/assets/baf07d11-dc3c-4c54-b537-ed0e9f4b435d" />
+<img width="1344" height="590" alt="image" src="https://github.com/user-attachments/assets/e4bd7d4a-a562-44a6-829e-f38493e1823f" />
   
 ### ➡ 3 设置完上面两个操作后，回到这边网页，点击 * Commit changes * 保存并上传
 
