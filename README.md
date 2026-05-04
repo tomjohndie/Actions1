@@ -21,26 +21,32 @@ Actions  白牌我的世界类型的游戏机 java 类游戏，Auto build NanoLi
 <img width="962" height="692" alt="image" src="https://github.com/user-attachments/assets/de34156e-240e-4c69-bd58-89fe38bee135" />
 
   ####  **Settings** 设置
-  -2. 找到左侧 **Agents** -  **General**
+ ➡ -2. 找到左侧 **Agents** -  **General**
   
-  -3. 点击 **General**
+ ➡ -3. 点击 **General**
   
-  -4. 往下划到最后
+ ➡ -4. 往下划到最后
   
 
 <img width="1039" height="459" alt="image" src="https://github.com/user-attachments/assets/4bad6f8f-862c-40dc-a77d-02a7b1159fa2" />
-1.  
+
+➡ 1.  
+
 默认是 **Read and write permissions**
+
 修改为 **Read repository contents and packages permissions**
-2.
+
+➡ 2.
+
 点击 **save** 保存
+
 
 <img width="946" height="671" alt="image" src="https://github.com/user-attachments/assets/eaa7e34f-9aa8-472e-b1dc-5d6ca5d1c2b3" />
 
-1.
+➡ 1.
 点击 **secrets and variables**
 
-2.
+➡ 2.
 
 点击 **Actions**
 
@@ -50,6 +56,8 @@ secrets 里要设置两个密钥 TELEGRAM_CHAT_ID 和 TELEGRAM_TOKEN
 
   #### 设置 * Settings *
 
+
+<img width="1461" height="356" alt="image" src="https://github.com/user-attachments/assets/baf07d11-dc3c-4c54-b537-ed0e9f4b435d" />
   
 ### ➡ 3 设置完上面两个操作后，回到这边网页，点击 * Commit changes * 保存并上传
 
